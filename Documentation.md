@@ -14,8 +14,8 @@ As showcased on the setup page, here is a simple way to create a doc generation 
 ```java
 registerCommand("my-addon", (source, args) -> {
     if (args.length == 1 && args[0].equalsIgnoreCase("docs")) {
-        JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(MyAddon.this, MyAddon.this.registration);
-        jsonDocGenerator.generateDocs();
+        JsonDocGenerator gen = new JsonDocGenerator(MyAddon.this, MyAddon.this.registration);
+        gen.generateDocs();
     }
 });
 ```
