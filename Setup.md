@@ -101,7 +101,8 @@ public class ElementRegistration {
         Types.register(reg);
 
         // FINALIZE
-        // After all elements are registered, we finalize by passing our elements into Skript's official registration 
+        // After all elements are registered, 
+        // we finalize by passing our elements into Skript's official registration 
         reg.finalizeRegistration();
     }
 
