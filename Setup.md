@@ -1,0 +1,75 @@
+Setting up SKR in your new addon is relatively fairly simple.
+
+# 1) Shading:
+You will need to shade SKR into your plugin, here is a simple example in a `build.gradle.kts` file.
+```kts
+plugins {
+    id("java")
+    id("com.gradleup.shadow") version "9.4.1"
+}
+
+repositories {
+    // JitPack
+    maven("https://jitpack.io") {
+        metadataSources {
+            mavenPom()
+            artifact()
+            // This ignores the .module file and forces Gradle to use the POM/JAR
+        }
+    }
+}
+
+dependencies {
+    // SkriptRegistration (check for latest release version in the releases tab)
+    implementation("com.github.ShaneBeee:SkriptRegistration:1.1.0")
+}
+
+tasks {
+    shadowJar {
+        relocate("com.github.shanebeee.skr", "my.addon.something.skr")
+    }
+    jar {
+        dependsOn(shadowJar)
+    }
+}
+```
+
+# 2) Setup Addon:
+```java
+public class MyAddon extends JavaPlugin {
+
+    private static MyAddon PLUGIN_INSTANCE;
+    Registration registration;
+
+    @Override
+    public void onEnable() {
+        PLUGIN_INSTANCE = this;
+        PluginManager pluginManager = Bukkit.getPluginManager();
+
+        // Only load addon if Skript is present
+        if (pluginManager.getPlugin("Skript") != null) {
+
+            if (Skript.isAcceptRegistrations()) {
+                this.registration = new Registration("MyAddon", true);
+
+                ElementRegistration.register(this.registration);
+            } else {
+                // Send an error message
+                return;
+            }
+        } else {
+            // Send an error message
+            return;
+        }
+
+        // We'll revisit this later
+        registerCommand("my-addon", (source, args) -> {
+            if (args.length == 1 && args[0].equalsIgnoreCase("docs")) {
+                JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(SkNMS.this, SkNMS.this.registration);
+                jsonDocGenerator.generateDocs();
+            }
+        });
+    }
+
+}
+```
