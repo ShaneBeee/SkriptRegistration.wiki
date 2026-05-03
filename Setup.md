@@ -86,7 +86,8 @@ public class ElementRegistration {
         EffSomeEffect.register(reg);
 
         // EVENTS
-        EvtSomeEvent.register(reg);
+        MyEvents.register(reg); // A class with multiple events
+        EvtSomeEvent.register(reg); // A class with a single event
 
         // EXPRESSIONS
         ExprSomeExpression.register(reg);
