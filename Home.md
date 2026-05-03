@@ -6,7 +6,7 @@ Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee
 # Registrations:
 - [**Types**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Types) (ClassInfos)
 - Structures
-- Events/EventValues
+- [**Events/EventValues**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Events)
 - Expressions
 - Effects
 - Conditions
