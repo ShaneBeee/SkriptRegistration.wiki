@@ -10,6 +10,7 @@ Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee
 - [**Expressions**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Expressions)
 - [**Effects**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Effects)
 - Conditions
+- Sections
 - Functions
 
 # JavaDocs:
