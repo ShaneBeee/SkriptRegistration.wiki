@@ -66,7 +66,7 @@ public class MyAddon extends JavaPlugin {
         // We'll revisit this later
         registerCommand("my-addon", (source, args) -> {
             if (args.length == 1 && args[0].equalsIgnoreCase("docs")) {
-                JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(SkNMS.this, SkNMS.this.registration);
+                JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(MyAddon.this, MyAddon.this.registration);
                 jsonDocGenerator.generateDocs();
             }
         });
