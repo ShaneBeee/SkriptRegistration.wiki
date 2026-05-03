@@ -11,3 +11,6 @@ Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee
 - [**Effects**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Effects)
 - Conditions
 - Functions
+
+# JavaDocs:
+You can find the JavaDocs for SKR [**here**](https://shanebeee.github.io/docs/SkriptRegistration/latest/)
