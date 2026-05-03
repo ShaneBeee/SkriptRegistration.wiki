@@ -2,7 +2,7 @@ In Skript there are generally 2 different wants to register events:
 1) You can have a class that extends `SimpleEvent` and register as many events as you'd like (Skript handles a lot of it for you).
 2) You can have a class that extends `SkriptEvent` for a single event that may need more attention.
 
-## SimpleEvents
+## SimpleEvents:
 ```java
 public class Events extends SimpleEvent {
 
@@ -32,3 +32,6 @@ public class Events extends SimpleEvent {
 
 }
 ```
+
+# SkriptEvent:
+Please see [**SkBee's Other Event Package**](https://github.com/ShaneBeee/SkBee/tree/master/src/main/java/com/shanebeestudios/skbee/elements/other/events) for examples.
