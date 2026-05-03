@@ -10,11 +10,11 @@ gen.generateDocs();
 ```
 
 Easiest way to generate is by creating a new command.  
-As showcased in the setup section, here is a simple way to create a doc generation command.
+As showcased on the setup page, here is a simple way to create a doc generation command in your plugin's `onEnable` method.
 ```java
 registerCommand("my-addon", (source, args) -> {
     if (args.length == 1 && args[0].equalsIgnoreCase("docs")) {
-        JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(MyPlugin.this, MyPlugin.this.registration);
+        JsonDocGenerator jsonDocGenerator = new JsonDocGenerator(MyAddon.this, MyAddon.this.registration);
         jsonDocGenerator.generateDocs();
     }
 });
