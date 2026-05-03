@@ -8,6 +8,6 @@ Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee
 - Structures
 - [**Events/EventValues**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Events)
 - Expressions
-- Effects
+- [**Effects**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Effects)
 - Conditions
 - Functions
