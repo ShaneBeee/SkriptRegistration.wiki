@@ -14,7 +14,7 @@ Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee
 - Functions
 
 # Documentation:
-Read more about SKR's built in Json Documentation generator [**here**]()
+Read more about SKR's built in Json Documentation generator [**here**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Documentation)
 
 # JavaDocs:
 You can find the latest JavaDocs for SKR [**here**](https://shanebeee.github.io/docs/SkriptRegistration/latest/)  
