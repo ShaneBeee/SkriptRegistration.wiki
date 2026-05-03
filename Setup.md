@@ -34,7 +34,8 @@ tasks {
 }
 ```
 
-# 2) Setup Addon:
+# 2) Setup Addon/Registration:
+Now that things are shaded and ready to go, we can setup our new addon. 
 ```java
 public class MyAddon extends JavaPlugin {
 
@@ -69,6 +70,39 @@ public class MyAddon extends JavaPlugin {
                 jsonDocGenerator.generateDocs();
             }
         });
+    }
+
+}
+```
+
+# 3) Register Elements:
+After we get our new addon setup, we can start registering some elements.  
+I personally prefer to do this in another class (or multiple classes) to keep things organized and tidy.
+```java
+public class ElementRegistration {
+
+    public static void register(Registration reg) {
+        // EFFECTS
+        EffSomeEffect.register(reg);
+
+        // EVENTS
+        EvtSomeEvent.register(reg);
+
+        // EXPRESSIONS
+        ExprSomeExpression.register(reg);
+
+        // SECTIONS
+        SecSomeSection.register(reg);
+
+        // STRUCTURES
+        StructSomeStructure.register(reg);
+
+        // TYPES
+        Types.register(reg);
+
+        // FINALIZE
+        // After all elements are registered, we finalize by passing our elements into Skript's official registration 
+        reg.finalizeRegistration();
     }
 
 }
