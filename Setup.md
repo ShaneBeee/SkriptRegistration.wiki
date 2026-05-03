@@ -38,20 +38,20 @@ tasks {
 ```java
 public class MyAddon extends JavaPlugin {
 
-    private static MyAddon PLUGIN_INSTANCE;
     Registration registration;
 
     @Override
     public void onEnable() {
-        PLUGIN_INSTANCE = this;
-        PluginManager pluginManager = Bukkit.getPluginManager();
 
         // Only load addon if Skript is present
-        if (pluginManager.getPlugin("Skript") != null) {
+        if (Bukkit.getPluginManager().getPlugin("Skript") != null) {
 
+            // Verify Skript is accepting new addons
             if (Skript.isAcceptRegistrations()) {
+                // Create a new instance of Registration (SKR)
                 this.registration = new Registration("MyAddon", true);
 
+                // Register your elements in another class (we'll visit this below)
                 ElementRegistration.register(this.registration);
             } else {
                 // Send an error message
