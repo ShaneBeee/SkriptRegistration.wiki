@@ -4,7 +4,7 @@ Welcome to the SkriptRegistration wiki!
 Learn how to setup a new addon using SKR [**here**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Setup)
 
 # Registrations:
-- Types (ClassInfos)
+- [**Types**](https://github.com/ShaneBeee/SkriptRegistration/wiki/Types) (ClassInfos)
 - Structures
 - Events/EventValues
 - Expressions
