@@ -1,0 +1,1 @@
+There is a lot to cover with Expressions, so for now please see [**SkBee's `other/expressions` Package**](https://github.com/ShaneBeee/SkBee/tree/master/src/main/java/com/shanebeestudios/skbee/elements/other/expressions) for examples.
